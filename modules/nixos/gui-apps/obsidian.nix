@@ -10,8 +10,7 @@
 
   config = lib.mkIf config.obsidian.enable {
     environment.systemPackages = [
-      # TODO - Remove this once build is fixed
-      (pkgs.obsidian.override {electron = pkgs.electron_44;})
+      pkgs.obsidian
     ];
   };
 }
